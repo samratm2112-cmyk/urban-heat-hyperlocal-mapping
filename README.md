@@ -61,7 +61,7 @@ Python, Satellite API, Folium, Streamlit, Pandas, NumPy
 - `requirements.txt`: Python dependencies
 
 ## Live demo
-https://rakshitha-m-r05-urban-heat-hyperlocal-mapping-appapp-2f7cnl.streamlit.app/
+https://samratm2112-cmyk-urban-heat-hyperlocal-mapping-appapp-r9h1hc.streamlit.app/
 
 ## License
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
